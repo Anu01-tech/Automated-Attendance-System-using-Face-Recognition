@@ -1,0 +1,7 @@
+numpy
+opencv-python
+face-recognition
+pandas
+cmake
+gspread
+oauth2client

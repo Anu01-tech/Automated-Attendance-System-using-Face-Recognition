@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+.venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Database / Encodings
+encodings/*.pickle
+!encodings/.gitkeep
+
+# Attendance Data (personal logs)
+attendance/*.csv
+!attendance/.gitkeep
+
+# IDE Configs
+.vscode/
+.idea/
+.project
+.pydevproject
+
+# Agent / Tool files
+.gemini/
+.agents/
+temp_test_workspace/
